@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Receita - Receitas Deliciosas</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #3a2c1f;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .btn-submit {
+            background-color: #d65a25;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-submit:hover {
+            background-color: #b84a1f;
+        }
+
+        .btn-cancel {
+            background-color: #999;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-cancel:hover {
+            background-color: #777;
+        }
+
+        .success-message {
+            display: none;
+            background-color: #4caf50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Adicionar Nova Receita</h1>
+        <p class="descricao">Compartilhe sua receita deliciosa conosco!</p>
+    </header>
+
+    <!-- FORMULÁRIO -->
+    <div class="form-container">
+        <div class="success-message" id="successMessage">
+            ✓ Receita adicionada com sucesso!
+        </div>
+
+        <form id="recipeForm">
+            <div class="form-group">
+                <label for="nome">Nome da Receita:</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: Bolo de Chocolate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="">-- Selecione uma categoria --</option>
+                    <option value="Entrada">Entrada</option>
+                    <option value="Prato Principal">Prato Principal</option>
+                    <option value="Acompanhamento">Acompanhamento</option>
+                    <option value="Sobremesa">Sobremesa</option>
+                    <option value="Bebida">Bebida</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tempo">Tempo de Preparo (em minutos):</label>
+                <input type="number" id="tempo" name="tempo" placeholder="Ex: 30" required>
+            </div>
+
+            <div class="form-group">
+                <label for="ingredientes">Ingredientes:</label>
+                <textarea id="ingredientes" name="ingredientes" placeholder="Liste os ingredientes, um por linha" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="modo">Modo de Preparo:</label>
+                <textarea id="modo" name="modo" placeholder="Descreva o passo a passo do preparo" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="imagem">URL da Imagem:</label>
+                <input type="url" id="imagem" name="imagem" placeholder="Ex: https://via.placeholder.com/300x200">
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn-submit">Adicionar Receita</button>
+                <a href="index.html" class="btn-cancel">Cancelar</a>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('recipeForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Aqui você pode implementar a lógica para salvar a receita
+            // Por enquanto, apenas mostramos a mensagem de sucesso
+            const successMessage = document.getElementById('successMessage');
+            successMessage.style.display = 'block';
+            
+            // Limpa o formulário
+            this.reset();
+            
+            // Oculta a mensagem após 3 segundos
+            setTimeout(function() {
+                successMessage.style.display = 'none';
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>

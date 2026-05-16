@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolo de Chocolate - Receitas Inspiradoras</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .recipe-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .recipe-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .recipe-info {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .info-item {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #d65a25;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-size: 18px;
+            color: #3a2c1f;
+        }
+
+        .recipe-section {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .recipe-section h3 {
+            color: #d65a25;
+            border-bottom: 2px solid #d65a25;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .ingredients-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .ingredients-list li:before {
+            content: "✓ ";
+            color: #d65a25;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .instructions-list {
+            list-style: none;
+            padding: 0;
+            counter-reset: step-counter;
+        }
+
+        .instructions-list li {
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f9f9f9;
+            border-left: 4px solid #d65a25;
+            counter-increment: step-counter;
+        }
+
+        .instructions-list li:before {
+            content: "Passo " counter(step-counter) ": ";
+            font-weight: bold;
+            color: #d65a25;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background-color: #999;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        .back-btn:hover {
+            background-color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Bolo de Chocolate</h1>
+        <p class="descricao">Um bolo macio e saboroso com cobertura de chocolate irresistível!</p>
+        <a href="index.html" class="back-btn">← Voltar</a>
+    </header>
+
+    <!-- RECEITA -->
+    <div class="recipe-container">
+        <img src="https://receitasdamama.pt/wp-content/uploads/2023/07/Bolo-de-Chocolate-1.webp" alt="Bolo de Chocolate" class="recipe-image">
+
+        <div class="recipe-info">
+            <div class="info-item">
+                <div class="info-label">Tempo de Preparo</div>
+                <div class="info-value">20 minutos</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Tempo de Cozimento</div>
+                <div class="info-value">35 minutos</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Rendimento</div>
+                <div class="info-value">10-12 fatias</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Nível de Dificuldade</div>
+                <div class="info-value">Fácil</div>
+            </div>
+        </div>
+
+        <!-- INGREDIENTES -->
+        <div class="recipe-section">
+            <h3>Ingredientes</h3>
+            
+            <h4>Para o Bolo:</h4>
+            <ul class="ingredients-list">
+                <li>2 xícaras de farinha de trigo</li>
+                <li>1 xícara de cacau em pó</li>
+                <li>2 colheres de chá de fermento químico</li>
+                <li>1/2 colher de chá de sal</li>
+                <li>1 xícara de açúcar</li>
+                <li>1/2 xícara de óleo vegetal</li>
+                <li>2 ovos</li>
+                <li>1 colher de chá de extrato de baunilha</li>
+                <li>1 xícara de água quente</li>
+                <li>1/2 xícara de iogurte natural</li>
+            </ul>
+
+            <h4 style="margin-top: 20px;">Para a Cobertura de Chocolate:</h4>
+            <ul class="ingredients-list">
+                <li>200g de chocolate meio amargo picado</li>
+                <li>1/2 xícara de manteiga</li>
+                <li>1/4 xícara de cacau em pó</li>
+                <li>1 xícara de açúcar de confeiteiro</li>
+                <li>1/4 xícara de leite</li>
+                <li>1 colher de chá de extrato de baunilha</li>
+            </ul>
+        </div>
+
+        <!-- MODO DE PREPARO -->
+        <div class="recipe-section">
+            <h3>Modo de Preparo</h3>
+            
+            <h4>Preparação do Bolo:</h4>
+            <ol class="instructions-list">
+                <li>Pré-aqueça o forno a 180°C e unte uma forma redonda de 20 cm com manteiga e farinha.</li>
+                <li>Em uma tigela, peneire a farinha, cacau em pó, fermento químico e sal.</li>
+                <li>Em outra tigela, bata o açúcar com o óleo vegetal até misturar bem.</li>
+                <li>Adicione os ovos um a um, batendo bem após cada adição.</li>
+                <li>Acrescente o extrato de baunilha e misture.</li>
+                <li>Intercale a adição dos ingredientes secos com o iogurte, começando e terminando com os ingredientes secos.</li>
+                <li>Despeje a água quente e misture até que a massa fique homogênea (a massa ficará bem líquida, o que é normal).</li>
+                <li>Despeje a massa na forma preparada.</li>
+                <li>Leve ao forno por 35-40 minutos ou até que um palito inserido no centro saia limpo.</li>
+                <li>Retire do forno e deixe esfriar na forma por 10 minutos, depois vire em uma grade para esfriar completamente.</li>
+            </ol>
+
+            <h4 style="margin-top: 20px;">Preparação da Cobertura:</h4>
+            <ol class="instructions-list" start="11">
+                <li>Em uma panela, derreta a manteiga em fogo baixo.</li>
+                <li>Adicione o chocolate picado e deixe derreter, mexendo ocasionalmente.</li>
+                <li>Retire do fogo e acrescente o cacau em pó, mexendo bem.</li>
+                <li>Adicione o açúcar de confeiteiro aos poucos, continuando a mexer.</li>
+                <li>Despeje o leite e o extrato de baunilha, e misture até obter uma consistência suave e cremosa.</li>
+                <li>Deixe esfriar por 5 minutos antes de usar.</li>
+            </ol>
+
+            <h4 style="margin-top: 20px;">Montagem Final:</h4>
+            <ol class="instructions-list" start="17">
+                <li>Certifique-se de que o bolo está completamente frio.</li>
+                <li>Coloque o bolo em um prato de servir.</li>
+                <li>Despeje a cobertura de chocolate sobre o bolo, deixando-a escorrer pelas laterais.</li>
+                <li>Use uma espátula para distribuir uniformemente, se desejar.</li>
+                <li>Deixe a cobertura firmar por alguns minutos antes de servir.</li>
+            </ol>
+        </div>
+
+        <!-- DICAS -->
+        <div class="recipe-section">
+            <h3>Dicas</h3>
+            <ul class="ingredients-list">
+                <li>Não abra a porta do forno nos primeiros 20 minutos de cozimento.</li>
+                <li>Para um bolo mais úmido, você pode fazer pequenos furos e regar com calda de chocolate antes de colocar a cobertura.</li>
+                <li>Se a cobertura ficar muito espessa, aqueça-a levemente ou adicione mais leite.</li>
+                <li>O bolo pode ser feito um dia antes e coberto no dia seguinte para facilitar.</li>
+                <li>Armazene em uma caixa hermética por até 3 dias.</li>
+                <li>Para um toque especial, decore com raspa de chocolate ou morangos.</li>
+                <li>Use chocolate de boa qualidade para uma cobertura mais saborosa.</li>
+            </ul>
+        </div>
+
+        <!-- VARIAÇÕES -->
+        <div class="recipe-section">
+            <h3>Variações</h3>
+            <ul class="ingredients-list">
+                <li><strong>Bolo com Calda:</strong> Faça pequenos furos no bolo morno e regue com uma calda de chocolate e café.</li>
+                <li><strong>Com Recheio:</strong> Corte o bolo horizontalmente e coloque um recheio de mousse de chocolate ou calda de chocolate entre as camadas.</li>
+                <li><strong>Com Nozes:</strong> Adicione 1/2 xícara de nozes picadas à massa do bolo.</li>
+                <li><strong>Versão Vegana:</strong> Substitua os ovos por 1/2 xícara de compota de maçã e use leite vegetal.</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-btn">← Voltar para o Menu Principal</a>
+    </div>
+
+</body>
+</html>

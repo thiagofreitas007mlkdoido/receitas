@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salada Caesar - Receitas Inspiradoras</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .recipe-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .recipe-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .recipe-info {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .info-item {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #d65a25;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-size: 18px;
+            color: #3a2c1f;
+        }
+
+        .recipe-section {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .recipe-section h3 {
+            color: #d65a25;
+            border-bottom: 2px solid #d65a25;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .ingredients-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .ingredients-list li:before {
+            content: "✓ ";
+            color: #d65a25;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .instructions-list {
+            list-style: none;
+            padding: 0;
+            counter-reset: step-counter;
+        }
+
+        .instructions-list li {
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f9f9f9;
+            border-left: 4px solid #d65a25;
+            counter-increment: step-counter;
+        }
+
+        .instructions-list li:before {
+            content: "Passo " counter(step-counter) ": ";
+            font-weight: bold;
+            color: #d65a25;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background-color: #999;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        .back-btn:hover {
+            background-color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Salada Caesar</h1>
+        <p class="descricao">Uma receita clássica e refrescante, perfeita como entrada ou acompanhamento!</p>
+        <a href="index.html" class="back-btn">← Voltar</a>
+    </header>
+
+    <!-- RECEITA -->
+    <div class="recipe-container">
+        <img src="https://img.saborosos.com.br/imagens/salada-caesar.jpg" alt="Salada Caesar" class="recipe-image">
+
+        <div class="recipe-info">
+            <div class="info-item">
+                <div class="info-label">Tempo de Preparo</div>
+                <div class="info-value">15 minutos</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Tempo Total</div>
+                <div class="info-value">15 minutos</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Rendimento</div>
+                <div class="info-value">4 porções</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Nível de Dificuldade</div>
+                <div class="info-value">Médio</div>
+            </div>
+        </div>
+
+        <!-- INGREDIENTES -->
+        <div class="recipe-section">
+            <h3>Ingredientes</h3>
+            
+            <h4>Para a Salada:</h4>
+            <ul class="ingredients-list">
+                <li>1 alface romana grande, picada</li>
+                <li>100g de queijo parmesão em lascas</li>
+                <li>1 xícara de croutons (cubos de pão torrado)</li>
+                <li>Sal e pimenta a gosto</li>
+            </ul>
+
+            <h4 style="margin-top: 20px;">Para o Molho Caesar:</h4>
+            <ul class="ingredients-list">
+                <li>4 filés de anchovas (ou 2 colheres de sopa de pasta de anchova)</li>
+                <li>2 dentes de alho pequenos, picados</li>
+                <li>1 colher de sopa de suco de limão fresco</li>
+                <li>1 colher de sopa de vinagre branco</li>
+                <li>2 colheres de sopa de maionese</li>
+                <li>1 colher de sopa de azeite extra virgem</li>
+                <li>1/2 colher de chá de mostarda de Dijon</li>
+                <li>1/4 colher de chá de pimenta preta moída</li>
+                <li>2 colheres de sopa de leite</li>
+                <li>Sal a gosto</li>
+            </ul>
+        </div>
+
+        <!-- MODO DE PREPARO -->
+        <div class="recipe-section">
+            <h3>Modo de Preparo</h3>
+            
+            <h4>Molho Caesar:</h4>
+            <ol class="instructions-list">
+                <li>Em uma tigela, coloque os filés de anchova e amasse bem com um garfo.</li>
+                <li>Adicione o alho picado e continue amassando até virar uma pasta fina.</li>
+                <li>Acrescente a maionese, mostarda de Dijon e misture bem.</li>
+                <li>Despeje o suco de limão, vinagre branco e azeite extra virgem.</li>
+                <li>Misture tudo muito bem até obter uma consistência homogênea.</li>
+                <li>Acrescente o leite e mexa para deixar o molho mais cremoso.</li>
+                <li>Tempere com sal e pimenta preta a gosto.</li>
+            </ol>
+
+            <h4 style="margin-top: 20px;">Montagem da Salada:</h4>
+            <ol class="instructions-list" start="8">
+                <li>Em uma tigela grande, coloque a alface romana picada.</li>
+                <li>Despeje o molho Caesar sobre a alface.</li>
+                <li>Misture bem até que todas as folhas estejam recobertas de molho.</li>
+                <li>Transfira para pratos individuais ou para uma tigela de servir.</li>
+                <li>Polvilhe o queijo parmesão em lascas por cima.</li>
+                <li>Distribua os croutons sobre a salada.</li>
+                <li>Sirva imediatamente e desfrute!</li>
+            </ol>
+        </div>
+
+        <!-- DICAS -->
+        <div class="recipe-section">
+            <h3>Dicas</h3>
+            <ul class="ingredients-list">
+                <li>Para uma versão vegetariana, omita as anchovas e adicione mais suco de limão e sal.</li>
+                <li>Você pode preparar o molho com antecedência, mas misture com a salada no último momento para evitar que fique mole.</li>
+                <li>Use alface romana bem fresca e fria para melhor resultado.</li>
+                <li>Os croutons caseiros são muito mais saborosos que os comprados prontos. Corte pão em cubos, tempere com alho, sal e azeite, e asse até ficar crocante.</li>
+                <li>Você pode adicionar peito de frango grelhado em cubos para deixar a salada mais substancial.</li>
+                <li>O queijo parmesão de boa qualidade faz toda a diferença no sabor.</li>
+            </ul>
+        </div>
+
+        <!-- VARIAÇÕES -->
+        <div class="recipe-section">
+            <h3>Variações</h3>
+            <ul class="ingredients-list">
+                <li><strong>Caesar com Frango:</strong> Adicione peito de frango grelhado e fatiado.</li>
+                <li><strong>Caesar com Camarão:</strong> Substitua o frango por camarão grelhado.</li>
+                <li><strong>Caesar Vegetariana:</strong> Omita as anchovas e adicione mais temperos e lemon juice.</li>
+                <li><strong>Caesar com Bacon:</strong> Polvilhe bacon crocante desfiado por cima da salada.</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-btn">← Voltar para o Menu Principal</a>
+    </div>
+
+</body>
+</html>
